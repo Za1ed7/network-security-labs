@@ -1,0 +1,9 @@
+*.docx
+~$*
+.DS_Store
+
+# Temporary working directories
+tmp/
+temp/
+temporary/
+.tmp/
