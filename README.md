@@ -1,6 +1,6 @@
 # Academic Network & Network Security Labs
 
-This repository is a student portfolio for documenting **Academic Network & Network Security Labs**. Lab folders are an organizational scaffold based on university material and previously identified lab topics. Labs 02 (Cisco IOS), 03 (Simple LAN with Switch and Hub), 04 (Inter-Subnet Network with Router and Switch), 05 (VLAN Configuration and Access Ports), 06 (VLAN Trunking Across Multiple Switches), 07 (Static Link Aggregation), 08 (Dynamic Link Aggregation with LACP), 09 (Layer 3 Switching and Inter-VLAN Routing), 10 (DHCP Server Configuration on Cisco Router), 11 (Dynamic Routing with OSPF), and 12 (OSPF Fault Tolerance and Reachability Testing) are documented with verified evidence; every other lab remains planned and pending evidence.
+This repository is a student portfolio for documenting **Academic Network & Network Security Labs**. Lab folders are an organizational scaffold based on university material and previously identified lab topics. Labs 02 (Cisco IOS), 03 (Simple LAN with Switch and Hub), 04 (Inter-Subnet Network with Router and Switch), 05 (VLAN Configuration and Access Ports), 06 (VLAN Trunking Across Multiple Switches), 07 (Static Link Aggregation), 08 (Dynamic Link Aggregation with LACP), 09 (Layer 3 Switching and Inter-VLAN Routing), 10 (DHCP Server Configuration on Cisco Router), 11 (Dynamic Routing with OSPF), 12 (OSPF Fault Tolerance and Reachability Testing), and 13 (Network Address Translation with NAT/PAT) are documented with verified evidence; every other lab remains planned and pending evidence.
 
 ## Purpose
 
@@ -10,7 +10,7 @@ Document academic and hands-on networking and network-security work with clear, 
 
 The planned scope includes network fundamentals, Cisco networking, switching and routing, VLANs, link aggregation, DHCP, OSPF, NAT, wireless networking, data-link security, access control lists, VPN/GRE, network utilities, and proxy topics. Windows Firewall and Linux Firewall are intentionally outside this repository's network-lab scope.
 
-Except for the verified Lab 02, Lab 03, Lab 04, Lab 05, Lab 06, Lab 07, Lab 08, Lab 09, Lab 10, Lab 11, and Lab 12 entries in the index, lab names reflect topics identified in university materials and are placeholders. A lab name does not assert completion.
+Except for the verified Lab 02, Lab 03, Lab 04, Lab 05, Lab 06, Lab 07, Lab 08, Lab 09, Lab 10, Lab 11, Lab 12, and Lab 13 entries in the index, lab names reflect topics identified in university materials and are placeholders. A lab name does not assert completion.
 
 ## Technologies / Environment
 
@@ -27,7 +27,7 @@ Cisco Packet Tracer is named for the Packet Tracer lab. Lab-specific versions, d
 
 ## Lab Index
 
-Labs 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, and 12 have been completed and documented with verified evidence. All other labs are **Planned / Pending Evidence**. “Not added” means this repository currently contains no supporting lab evidence for that entry.
+Labs 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, and 13 have been completed and documented with verified evidence. All other labs are **Planned / Pending Evidence**. “Not added” means this repository currently contains no supporting lab evidence for that entry.
 
 | Lab | Topic | Status | Evidence |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Labs 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, and 12 have been completed and docu
 | [21-dhcp](labs/21-dhcp/) | DHCP | Completed | [Lab 10 README](./labs/21-dhcp/README.md) |
 | [22-ospf](labs/22-ospf/) | OSPF | Completed | [Lab 11 README](./labs/22-ospf/README.md) |
 | [23-ospf-fault-tolerance](labs/23-ospf-fault-tolerance/) | OSPF fault tolerance | Completed | [Lab 12 README](./labs/23-ospf-fault-tolerance/README.md) |
-| `24-nat` | Network address translation (NAT) | Planned / Pending Evidence | Not added |
+| [24-nat](labs/24-nat/) | Network address translation (NAT) | Completed | [Lab 13 README](./labs/24-nat/README.md) |
 
 ## Evidence Policy
 
