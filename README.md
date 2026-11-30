@@ -1,6 +1,6 @@
 # Academic Network & Network Security Labs
 
-This repository is a student portfolio for documenting **Academic Network & Network Security Labs**. Lab folders are an organizational scaffold based on university material and previously identified lab topics. Labs 02 (Cisco IOS), 03 (Simple LAN with Switch and Hub), 04 (Inter-Subnet Network with Router and Switch), 05 (VLAN Configuration and Access Ports), 06 (VLAN Trunking Across Multiple Switches), 07 (Static Link Aggregation), 08 (Dynamic Link Aggregation with LACP), 09 (Layer 3 Switching and Inter-VLAN Routing), 10 (DHCP Server Configuration on Cisco Router), 11 (Dynamic Routing with OSPF), 12 (OSPF Fault Tolerance and Reachability Testing), 13 (Network Address Translation with NAT/PAT), 14 (Virtual Local Networks and Inter-VLAN Routing), and 15 (Virtual Local Networks and Inter-VLAN Routing) are documented with verified evidence; every other lab remains planned and pending evidence.
+This repository is a student portfolio for documenting **Academic Network & Network Security Labs**. Lab folders are an organizational scaffold based on university material and previously identified lab topics. Labs 02 (Cisco IOS), 03 (Simple LAN with Switch and Hub), 04 (Inter-Subnet Network with Router and Switch), 05 (VLAN Configuration and Access Ports), 06 (VLAN Trunking Across Multiple Switches), 07 (Static Link Aggregation), 08 (Dynamic Link Aggregation with LACP), 09 (Layer 3 Switching and Inter-VLAN Routing), 10 (DHCP Server Configuration on Cisco Router), 11 (Dynamic Routing with OSPF), 12 (OSPF Fault Tolerance and Reachability Testing), 13 (Network Address Translation with NAT/PAT), 14 (Virtual Local Networks and Inter-VLAN Routing), 15 (Virtual Local Networks and Inter-VLAN Routing), and an additional Lab 2 report (Wireless Networks, Equipment Configuration & Packet Simulation) are documented with verified evidence; every other lab remains planned and pending evidence.
 
 ## Purpose
 
@@ -10,7 +10,7 @@ Document academic and hands-on networking and network-security work with clear, 
 
 The planned scope includes network fundamentals, Cisco networking, switching and routing, VLANs, link aggregation, DHCP, OSPF, NAT, wireless networking, data-link security, access control lists, VPN/GRE, network utilities, and proxy topics. Windows Firewall and Linux Firewall are intentionally outside this repository's network-lab scope.
 
-Except for the verified Lab 02, Lab 03, Lab 04, Lab 05, Lab 06, Lab 07, Lab 08, Lab 09, Lab 10, Lab 11, Lab 12, Lab 13, Lab 14, and Lab 15 entries in the index, lab names reflect topics identified in university materials and are placeholders. A lab name does not assert completion.
+Except for the verified Lab 02, Lab 03, Lab 04, Lab 05, Lab 06, Lab 07, Lab 08, Lab 09, Lab 10, Lab 11, Lab 12, Lab 13, Lab 14, Lab 15, and the additional Lab 2 report entry in the index, lab names reflect topics identified in university materials and are placeholders. A lab name does not assert completion.
 
 ## Technologies / Environment
 
@@ -27,7 +27,7 @@ Cisco Packet Tracer is named for the Packet Tracer lab. Lab-specific versions, d
 
 ## Lab Index
 
-Labs 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, and 15 have been completed and documented with verified evidence. All other labs are **Planned / Pending Evidence**. “Not added” means this repository currently contains no supporting lab evidence for that entry.
+Labs 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, and 15, along with the additional Lab 2 report on wireless networks, equipment configuration, and packet simulation, have been completed and documented with verified evidence. All other labs are **Planned / Pending Evidence**. “Not added” means this repository currently contains no supporting lab evidence for that entry.
 
 | Lab | Topic | Status | Evidence |
 |---|---|---|---|
@@ -55,6 +55,7 @@ Labs 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, and 15 have been comple
 | [24-nat](labs/24-nat/) | Network address translation (NAT) | Completed | [Lab 13 README](./labs/24-nat/README.md) |
 | [25-vlans-and-inter-vlan-routing](labs/25-vlans-and-inter-vlan-routing/) | VLANs and inter-VLAN routing | Completed | [Lab 14 README](./labs/25-vlans-and-inter-vlan-routing/README.md) |
 | [26-lab-15-vlans](labs/26-lab-15-vlans/) | VLANs and inter-VLAN routing | Completed | [Lab 15 README](./labs/26-lab-15-vlans/README.md) |
+| [27-lab-02-wireless-and-config](labs/27-lab-02-wireless-and-config/) | Wireless networks, equipment configuration, and packet simulation (Lab 2 report) | Completed | [Lab README](./labs/27-lab-02-wireless-and-config/README.md) |
 
 ## Evidence Policy
 
