@@ -1,6 +1,6 @@
 # Academic Network & Network Security Labs
 
-This repository is a student portfolio for documenting **Academic Network & Network Security Labs**. Lab folders are an organizational scaffold based on university material and previously identified lab topics. Lab 02 (Cisco IOS) is documented with verified evidence; every other lab remains planned and pending evidence.
+This repository is a student portfolio for documenting **Academic Network & Network Security Labs**. Lab folders are an organizational scaffold based on university material and previously identified lab topics. Labs 02 (Cisco IOS) and 03 (Simple LAN with Switch and Hub) are documented with verified evidence; every other lab remains planned and pending evidence.
 
 ## Purpose
 
@@ -10,7 +10,7 @@ Document academic and hands-on networking and network-security work with clear, 
 
 The planned scope includes network fundamentals, Cisco networking, switching and routing, VLANs, link aggregation, DHCP, OSPF, NAT, wireless networking, data-link security, access control lists, VPN/GRE, network utilities, and proxy topics. Windows Firewall and Linux Firewall are intentionally outside this repository's network-lab scope.
 
-Except for the verified Lab 02 entry in the index, lab names reflect topics identified in university materials and are placeholders. A lab name does not assert completion.
+Except for the verified Lab 02 and Lab 03 entries in the index, lab names reflect topics identified in university materials and are placeholders. A lab name does not assert completion.
 
 ## Technologies / Environment
 
@@ -27,7 +27,7 @@ Cisco Packet Tracer is named for the Packet Tracer lab. Lab-specific versions, d
 
 ## Lab Index
 
-Only Lab 02 has been completed and documented with verified evidence. All other labs are **Planned / Pending Evidence**. “Not added” means this repository currently contains no supporting lab evidence for that entry.
+Labs 02 and 03 have been completed and documented with verified evidence. All other labs are **Planned / Pending Evidence**. “Not added” means this repository currently contains no supporting lab evidence for that entry.
 
 | Lab | Topic | Status | Evidence |
 |---|---|---|---|
@@ -42,7 +42,7 @@ Only Lab 02 has been completed and documented with verified evidence. All other 
 | `11-pptp` | PPTP | Planned / Pending Evidence | Not added |
 | `12-basic-network` | Basic networking | Planned / Pending Evidence | Not added |
 | [13-cisco-ios](labs/13-cisco-ios/) | Cisco IOS | Completed | [Lab 02 README](./labs/13-cisco-ios/README.md) |
-| `14-switch-and-hub` | Switches and hubs | Planned / Pending Evidence | Not added |
+| [14-switch-and-hub](labs/14-switch-and-hub/) | Switches and hubs | Completed | [Lab 03 README](./labs/14-switch-and-hub/README.md) |
 | `15-router-and-switch` | Routers and switches | Planned / Pending Evidence | Not added |
 | `16-vlan-part-1` | VLAN — Part 1 | Planned / Pending Evidence | Not added |
 | `17-vlan-part-2` | VLAN — Part 2 | Planned / Pending Evidence | Not added |
