@@ -1,6 +1,6 @@
 # Academic Network & Network Security Labs
 
-This repository is a student portfolio for documenting **Academic Network & Network Security Labs**. Lab folders are an organizational scaffold based on university material and previously identified lab topics. Labs 02 (Cisco IOS), 03 (Simple LAN with Switch and Hub), 04 (Inter-Subnet Network with Router and Switch), and 05 (VLAN Configuration and Access Ports) are documented with verified evidence; every other lab remains planned and pending evidence.
+This repository is a student portfolio for documenting **Academic Network & Network Security Labs**. Lab folders are an organizational scaffold based on university material and previously identified lab topics. Labs 02 (Cisco IOS), 03 (Simple LAN with Switch and Hub), 04 (Inter-Subnet Network with Router and Switch), 05 (VLAN Configuration and Access Ports), and 06 (VLAN Trunking Across Multiple Switches) are documented with verified evidence; every other lab remains planned and pending evidence.
 
 ## Purpose
 
@@ -10,7 +10,7 @@ Document academic and hands-on networking and network-security work with clear, 
 
 The planned scope includes network fundamentals, Cisco networking, switching and routing, VLANs, link aggregation, DHCP, OSPF, NAT, wireless networking, data-link security, access control lists, VPN/GRE, network utilities, and proxy topics. Windows Firewall and Linux Firewall are intentionally outside this repository's network-lab scope.
 
-Except for the verified Lab 02, Lab 03, Lab 04, and Lab 05 entries in the index, lab names reflect topics identified in university materials and are placeholders. A lab name does not assert completion.
+Except for the verified Lab 02, Lab 03, Lab 04, Lab 05, and Lab 06 entries in the index, lab names reflect topics identified in university materials and are placeholders. A lab name does not assert completion.
 
 ## Technologies / Environment
 
@@ -27,7 +27,7 @@ Cisco Packet Tracer is named for the Packet Tracer lab. Lab-specific versions, d
 
 ## Lab Index
 
-Labs 02, 03, 04, and 05 have been completed and documented with verified evidence. All other labs are **Planned / Pending Evidence**. “Not added” means this repository currently contains no supporting lab evidence for that entry.
+Labs 02, 03, 04, 05, and 06 have been completed and documented with verified evidence. All other labs are **Planned / Pending Evidence**. “Not added” means this repository currently contains no supporting lab evidence for that entry.
 
 | Lab | Topic | Status | Evidence |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Labs 02, 03, 04, and 05 have been completed and documented with verified evidenc
 | [14-switch-and-hub](labs/14-switch-and-hub/) | Switches and hubs | Completed | [Lab 03 README](./labs/14-switch-and-hub/README.md) |
 | [15-router-and-switch](labs/15-router-and-switch/) | Routers and switches | Completed | [Lab 04 README](./labs/15-router-and-switch/README.md) |
 | [16-vlan-part-1](labs/16-vlan-part-1/) | VLAN — Part 1 | Completed | [Lab 05 README](./labs/16-vlan-part-1/README.md) |
-| `17-vlan-part-2` | VLAN — Part 2 | Planned / Pending Evidence | Not added |
+| [17-vlan-part-2](labs/17-vlan-part-2/) | VLAN — Part 2 | Completed | [Lab 06 README](./labs/17-vlan-part-2/README.md) |
 | `18-static-link-aggregation` | Static link aggregation | Planned / Pending Evidence | Not added |
 | `19-dynamic-link-aggregation` | Dynamic link aggregation | Planned / Pending Evidence | Not added |
 | `20-layer-3-switching` | Layer 3 switching | Planned / Pending Evidence | Not added |
